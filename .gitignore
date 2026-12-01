@@ -1,0 +1,25 @@
+<CodeBlock language="gitignore" editable>
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+Jupyter
+.ipynb_checkpoints/
+Datasets
+data/
+*.csv
+Trained models and checkpoints
+models/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+Environment variables
+.env
+IDE
+.vscode/
+Logs
+*.log
+</CodeBlock>
